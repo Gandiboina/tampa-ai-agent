@@ -1,0 +1,1 @@
+complaint_id,resident_name,contact_info,complaint_type,description,address,latitude,longitude,image_path,created_at,status,assigned_department,priority,remarks,last_updated
